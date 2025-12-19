@@ -1,0 +1,66 @@
+## ===============================
+## Visual Studio / .NET
+## ===============================
+
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## ===============================
+## Build results
+## ===============================
+
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## ===============================
+## ASP.NET Core
+## ===============================
+
+appsettings.Development.json
+appsettings.Production.json
+
+## ===============================
+## Rider / VS Code
+## ===============================
+
+.idea/
+.vscode/
+*.code-workspace
+
+## ===============================
+## Logs
+## ===============================
+
+*.log
+
+## ===============================
+## OS files
+## ===============================
+
+.DS_Store
+Thumbs.db
+
+## ===============================
+## Node / Frontend (if any)
+## ===============================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## ===============================
+## Packages
+## ===============================
+
+packages/
+*.nupkg
